@@ -1,0 +1,6 @@
+*.exe
+*.dat
+pruebas/bin/
+pruebas/trabajo_e2e/
+pruebas/salida_e2e.txt
+README.md
